@@ -6,7 +6,7 @@ A deep learning-based image classification application that identifies 10 differ
 
 **Try the Animal Species Recognition application here:**
 
-👉 https://animal-species-recognition-gnqlffwaok5v3bwrydvrbm.streamlit.app/
+👉 https://animal-species-recognition-cm3bnspnd3kncuwebj5scf.streamlit.app/
 
 Upload an animal photograph and see the model predict its species with a confidence score and top 3 predictions.
 ## 🚀 Live Demo
